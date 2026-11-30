@@ -343,3 +343,7 @@ input:focus-visible {
     height: 50px;
   }
 }
+thead,
+.row-header, .column-header {
+  visibility: collapse;
+}
