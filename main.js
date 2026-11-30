@@ -90,7 +90,7 @@ const hihat = new Tone.NoiseSynth({
     sustain: 0,
     release: 0.01
   }
-}).connect(hihatFilter);
+}).connect(hihatFilter); //hihat passes through a filter first 
 
 //this function plays a drum sound
 function playDrum(row, time = Tone.now(), volume = 0.7) {
